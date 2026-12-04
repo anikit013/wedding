@@ -58,7 +58,6 @@ h1,h2,h3,p{margin:0}
 canvas#cv{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab;transition:opacity .7s}
 canvas.gone{opacity:0;pointer-events:none}
 .hint{margin-top:12px;font-size:.85rem;color:var(--soft)}
-.skip{margin-top:6px;background:none;border:0;color:var(--rose);font:600 .85rem var(--sans);text-decoration:underline;cursor:pointer;padding:6px}
 .cd{display:none;gap:10px;justify-content:center;margin-top:18px}.cd.on{display:flex}
 .cd div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px 12px;min-width:64px}
 .cd b{display:block;font:700 1.5rem var(--serif);color:var(--rose)}.cd span{font-size:.7rem;color:var(--soft)}
@@ -129,7 +128,6 @@ a.chip{text-decoration:none;font-weight:600}
     <p class="lbl" data-k="datelbl"></p>
     <div class="scratch" id="sc"><div class="under"><p class="d" data-k="dd"></p><p class="m" data-k="wd"></p><p class="s" data-k="bs"></p></div><canvas id="cv" aria-hidden="true"></canvas></div>
     <p class="hint" id="hint" data-k="hint"></p>
-    <button class="skip" id="skip" type="button" data-k="skip"></button>
     <div class="cd" id="cd" aria-live="polite"></div>
   </div>
 </header>
@@ -187,7 +185,6 @@ dd:["०९ डिसेम्बर","9 December","०९ दिसम्बर
 wd:["बुधबार · २०२६","Wednesday · 2026","बुधवार · २०२६","बुधदिन · २०२६"],
 bs:["२०८३ साल मंसिर २३ गते","23 Mangsir 2083 (B.S.)","२३ मंसिर २०८३","२३ मंसिर २०८३"],
 hint:["औँलाले वा माउसले घस्नुहोस्","Scratch with your finger or mouse","उंगली या माउस से रगड़ें","आँगुर वा माउस सँ घसू"],
-skip:["सिधै देखाउनुहोस्","Just show me","सीधे दिखाएँ","सोझे देखाउ"],
 sc:["यहाँ घस्नुहोस्","Scratch here","यहाँ खुरचें","एतय घसू"],
 open:["निमन्त्रणा खोल्नुहोस्","Open invitation","निमंत्रण खोलें","निमंत्रण खोलू"],
 vivah:["शुभ विवाह","Shubh Vivah, the Wedding","शुभ विवाह","शुभ विवाह"],
@@ -261,12 +258,11 @@ function paint(){var r=sc.getBoundingClientRect();W=r.width;H=r.height;cv.width=
 function pt(e){var r=cv.getBoundingClientRect();return{x:e.clientX-r.left,y:e.clientY-r.top}}
 function stroke(a,b){ctx.globalCompositeOperation='destination-out';ctx.lineWidth=40;ctx.lineCap='round';ctx.lineJoin='round';ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.stroke()}
 function cleared(){var d=ctx.getImageData(0,0,cv.width,cv.height).data,n=0,c=0;for(var i=3;i<d.length;i+=64){c++;if(d[i]<20)n++}return n/c}
-function reveal(){if(revealed)return;revealed=true;cv.classList.add('gone');document.getElementById('hint').style.display='none';document.getElementById('skip').style.display='none';startCd()}
+function reveal(){if(revealed)return;revealed=true;cv.classList.add('gone');document.getElementById('hint').style.display='none';startCd()}
 cv.addEventListener('pointerdown',function(e){if(revealed)return;drawing=true;cv.setPointerCapture(e.pointerId);last=pt(e);stroke(last,last)});
 cv.addEventListener('pointermove',function(e){if(!drawing)return;var p=pt(e);stroke(last,p);last=p});
 function up(){if(!drawing)return;drawing=false;if(cleared()>.5)reveal()}
 cv.addEventListener('pointerup',up);cv.addEventListener('pointercancel',up);
-document.getElementById('skip').addEventListener('click',reveal);
 var tmr;function startCd(){var el=document.getElementById('cd');el.classList.add('on');var target=new Date('2026-12-09T19:00:00+05:45').getTime();
  function tick(){var ms=target-Date.now();if(ms<=0){el.innerHTML='<p class="en">'+t('hp')+'</p>';return}
   var v=[Math.floor(ms/864e5),Math.floor(ms%864e5/36e5),Math.floor(ms%36e5/6e4),Math.floor(ms%6e4/1e3)].map(function(x){return lang!=='en'?String(x).replace(/\d/g,function(c){return '०१२३४५६७८९'[c]}):x});
