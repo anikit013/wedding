@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="ne">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#e9eff3">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="अश्विनी र सृजनाको शुभ विवाहको निमन्त्रणा।">
+  <title>शुभ विवाह — अश्विनी संग सृजना</title>
+  <script>
+    /* Apply the saved or system theme before first paint to avoid a flash. */
+    try {
+      var t = localStorage.getItem('wedding-theme');
+      if (t !== 'dark' && t !== 'light') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.dataset.theme = t;
+    } catch (e) { document.documentElement.dataset.theme = 'light'; }
+  </script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">मुख्य सामग्रीमा जानुहोस्</a>
+
+  <div class="preview-notice" role="status">
+    <span class="notice-dot" aria-hidden="true"></span>
+    <span data-i18n="previewNotice">पूर्वावलोकन मात्र — परिवारबाट विवरण पुष्टि भएपछि मात्र साझा गर्नुहोस्</span>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Wedding invitation home">
+      <span class="brand-seal" aria-hidden="true">ॐ</span>
+      <span class="brand-name" data-i18n="brandName">शुभ विवाह</span>
+    </a>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#top" data-i18n="navHome">गृहपृष्ठ</a>
+      <a href="#celebrations" data-i18n="navEvents">कार्यक्रम</a>
+      <a href="#families" data-i18n="navFamilies">परिवार</a>
+    </nav>
+
+    <div class="header-controls">
+      <div class="segmented" role="group" aria-label="Language" data-i18n-aria="languageControl">
+        <button type="button" class="seg-button is-active" data-lang-choice="ne" aria-pressed="true" lang="ne">नेपाली</button>
+        <button type="button" class="seg-button" data-lang-choice="en" aria-pressed="false" lang="en">English</button>
+      </div>
+      <div class="segmented" role="group" aria-label="Appearance" data-i18n-aria="appearanceControl">
+        <button type="button" class="seg-button seg-icon is-active" data-theme-choice="light" aria-pressed="true" aria-label="Light mode" title="Light mode" data-i18n-aria="lightMode" data-i18n-title="lightMode">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+        </button>
+        <button type="button" class="seg-button seg-icon" data-theme-choice="dark" aria-pressed="false" aria-label="Dark mode" title="Dark mode" data-i18n-aria="darkMode" data-i18n-title="darkMode">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.2A8.5 8.5 0 0 1 8.8 3.8 8.7 8.7 0 1 0 20.2 15.2Z"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-stage">
+        <div class="arch arch-side arch-left" aria-hidden="true"></div>
+        <div class="arch arch-side arch-right" aria-hidden="true"></div>
+
+        <div class="arch arch-main">
+          <div class="hero-inner">
+            <p class="invocation" data-i18n="invocation">॥ श्री गणेशाय नमः ॥</p>
+            <p class="eyebrow" data-i18n="heroEyebrow">मंगलमय अवसरमा हार्दिक निमन्त्रणा</p>
+            <h1 id="hero-title" data-i18n="heroTitle">शुभ विवाह</h1>
+            <p class="hero-subtitle" data-i18n="heroSubtitle">स्नेह, आशीर्वाद र शुभकामनासहित</p>
+
+            <div class="couple">
+              <p class="person">
+                <span class="person-role" data-i18n="groomRole">वर</span>
+                <span class="name-deva">आयुष्मान अश्विनी कुमार चौधरी</span>
+              </p>
+              <p class="couple-join" data-i18n="coupleJoin">संग</p>
+              <p class="person">
+                <span class="person-role" data-i18n="brideRole">वधू</span>
+                <span class="name-deva">आयुष्मती सृजना देव</span>
+              </p>
+            </div>
+
+            <div class="date-block">
+              <span class="date-label" data-i18n="weddingDateLabel">विवाहको मिति</span>
+              <time class="date-large" datetime="2026-12-09" data-i18n="weddingDateLarge">९ डिसेम्बर २०२६</time>
+              <span class="date-secondary" data-i18n="weddingBsDate">२०८३ मंसिर २३ गते · बुधवार</span>
+            </div>
+
+            <p class="hero-invite" data-i18n="heroInvite">यस शुभ अवसरमा यहाँहरूको गरिमामय उपस्थितिका लागि सादर निमन्त्रणा गर्दछौँ।</p>
+            <p class="draft-label" data-i18n="draftWording">निमन्त्रणाको प्रस्तावित शब्दावली — परिवारको स्वीकृति आवश्यक</p>
+          </div>
+        </div>
+      </div>
+
+      <p class="name-note" data-i18n="nameNote">नाम मूल निमन्त्रणापत्रमा छापिएअनुसार राखिएका छन्। अंग्रेजी हिज्जे परिवारबाट पुष्टि हुन बाँकी छ।</p>
+    </section>
+
+    <section class="intro" aria-label="Invitation message">
+      <p data-i18n="introText">दुई परिवारको स्नेह र आशीर्वादसँगै, नयाँ जीवनयात्राको शुभारम्भमा सहभागी भइदिनुहुन हार्दिक अनुरोध।</p>
+    </section>
+
+    <section class="celebrations section-wrap" id="celebrations" aria-labelledby="events-title">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="eventsEyebrow">शुभ अवसरहरू</p>
+        <h2 id="events-title" data-i18n="eventsTitle">विवाहका कार्यक्रम</h2>
+        <p class="section-description" data-i18n="eventsIntro">हामीसँगै यी विशेष दिनहरूमा सहभागी भईदिनुहोस्। प्रत्येक कार्यक्रमको विवरण छुट्टाछुट्टै प्रस्तुत गरिएको छ।</p>
+      </div>
+      <ol class="timeline" id="event-list"></ol>
+      <p class="timezone-note">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+        <span data-i18n="timezoneNote">समय क्षेत्र Asia/Kathmandu (नेपाल समय) अस्थायी रूपमा राखिएको छ — परिवारबाट पुष्टि हुन बाँकी।</span>
+      </p>
+    </section>
+
+    <section class="families section-wrap" id="families" aria-labelledby="families-title">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="familiesEyebrow">परिवारको आशीर्वाद</p>
+        <h2 id="families-title" data-i18n="familiesTitle">दुवै परिवार</h2>
+        <p class="section-description" data-i18n="familiesIntro">मूल निमन्त्रणापत्रमा उल्लेख गरिएका अभिभावकहरूको नाम।</p>
+      </div>
+      <div class="family-split">
+        <article class="family-side">
+          <p class="family-label" data-i18n="groomFamilyLabel">वर पक्षका अभिभावक</p>
+          <h3>श्री अरविन्द कुमार चौधरी</h3>
+          <p class="family-and" data-i18n="and">तथा</p>
+          <h3>श्रीमती नीलम देवी चौधरी</h3>
+        </article>
+        <article class="family-side">
+          <p class="family-label" data-i18n="brideFamilyLabel">वधू पक्षका अभिभावक</p>
+          <h3>श्री रामाकान्त देव</h3>
+          <p class="family-and" data-i18n="and">तथा</p>
+          <h3>सरिता देवी</h3>
+        </article>
+      </div>
+      <p class="family-source" data-i18n="sourceNamesNote">नाम मूल निमन्त्रणापत्रअनुसार। सम्बन्धसूचक शब्द र अंग्रेजी हिज्जे पुष्टि गर्न बाँकी।</p>
+    </section>
+
+    <section class="blessing" aria-labelledby="blessing-title">
+      <div class="blessing-inner">
+        <p class="eyebrow" data-i18n="blessingEyebrow">मंगलकामना</p>
+        <h2 id="blessing-title" data-i18n="blessingTitle">तपाईंहरूको उपस्थितिले हाम्रो खुसी पूर्ण हुनेछ।</h2>
+        <p data-i18n="blessingText">माया, आशीर्वाद र शुभेच्छाका साथ — अश्विनी र सृजना तथा दुवै परिवार।</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="footer-title" data-i18n="footerTitle">अश्विनी संग सृजना</p>
+    <p class="footer-subtitle" data-i18n="footerSubtitle">शुभ विवाह · ९ डिसेम्बर २०२६</p>
+    <p class="footer-note" data-i18n="footerNote">यो वेबसाइट प्रारम्भिक पूर्वावलोकन हो। परिवारबाट सबै विवरण पुष्टि भएपछि मात्र सार्वजनिक रूपमा साझा गर्नुहोस्।</p>
+  </footer>
+
+  <div class="sr-only" id="settings-announcer" aria-live="polite" aria-atomic="true"></div>
+  <script src="app.js"></script>
+</body>
+</html>
